@@ -1,0 +1,5 @@
+{
+  "name": "Copy of nipurl",
+  "description": "A sleek, single-page URL shortener application powered by the Gemini API to generate creative and memorable short links. Features a dark mode interface, copy-to-clipboard functionality, and a history of your shortened URLs.",
+  "requestFramePermissions": []
+}

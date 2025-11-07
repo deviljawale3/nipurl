@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><defs><linearGradient id=%22g%22 x1=%220%25%22 y1=%220%25%22 x2=%22100%25%22 y2=%22100%25%22><stop offset=%220%25%22 stop-color=%22%237C5CFF%22 /><stop offset=%22100%25%22 stop-color=%22%23FF6B6B%22 /></linearGradient></defs><path fill=%22url(%23g)%22 d=%22M50 5C25.1 5 5 25.1 5 50s20.1 45 45 45 45-20.1 45-45S74.9 5 50 5zm18.5 56.2h-12V39.4c0-1.8-1.5-3.3-3.3-3.3H39.4c-1.8 0-3.3 1.5-3.3 3.3v21.8H24.3c-1.8 0-3.3-1.5-3.3-3.3V34.1c0-1.8 1.5-3.3 3.3-3.3h37.5c1.8 0 3.3 1.5 3.3 3.3v27.1c0 1.8-1.5 3.3-3.3 3.3z%22/></svg>">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0F1115">
+    <title>Nip | AI-Powered URL Shortener</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['Playfair Display', 'serif'],
+            },
+            colors: {
+              'brand-neon': '#7C5CFF',
+              'brand-coral': '#FF6B6B',
+              'dark-bg': '#0F1115',
+              'dark-card': 'rgba(22, 24, 30, 0.5)',
+              'dark-border': 'rgba(255, 255, 255, 0.1)',
+              'light-text': '#E5E7EB',
+              'mid-text': '#9CA3AF',
+            },
+            keyframes: {
+              'fade-in': {
+                '0%': { opacity: '0', transform: 'translateY(10px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              'pulse-once': {
+                '0%, 100%': { transform: 'scale(1)' },
+                '50%': { transform: 'scale(1.25)' },
+              },
+            },
+            animation: {
+              'fade-in': 'fade-in 0.5s ease-out forwards',
+              'pulse-once': 'pulse-once 0.5s ease-in-out',
+            },
+            boxShadow: {
+              'aura-glow': '0 0 35px 8px rgba(124, 92, 255, 0.2), 0 0 15px 4px rgba(124, 92, 255, 0.15)',
+              'aura-glow-strong': '0 0 55px 12px rgba(124, 92, 255, 0.25)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #0F1115;
+        background-image: 
+          radial-gradient(circle at 15% 15%, rgba(124, 92, 255, 0.3) 0%, transparent 25%),
+          radial-gradient(circle at 85% 75%, rgba(255, 107, 107, 0.2) 0%, transparent 25%);
+        background-attachment: fixed;
+      }
+      .glass-panel {
+        background-color: rgba(30, 32, 40, 0.5); /* Semi-transparent background */
+        backdrop-filter: blur(12px); /* Frosted glass effect */
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.1); /* Subtle border */
+      }
+      .tilt-element {
+        transform-style: preserve-3d;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
